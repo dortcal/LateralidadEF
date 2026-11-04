@@ -8,3 +8,9 @@ Aventura interactiva para la pizarra digital (Educación Infantil, 5 años) que 
 - Es un único archivo HTML que funciona sin conexión: basta con abrir `index.html` en el navegador.
 
 Pulsa «Docente» dentro de la actividad para ver las orientaciones de cada orden.
+
+## Autoría y licencia
+
+Diseñado por **David OZC**.
+
+© 2026 David OZC. Uso gratuito en centros educativos. Licencia **CC BY-NC-ND 4.0** (Reconocimiento – NoComercial – SinObraDerivada): se puede compartir sin cambios y citando al autor; no se permite modificarla, venderla ni presentarla como propia sin su permiso. Ver `LICENSE`.
