@@ -144,6 +144,31 @@
   .startLegal .ccb{height:28px;width:auto;display:block}
   .startLegal .lg{opacity:.9;max-width:62em}
   @media (max-height:600px){.startLegal .lg{display:none}}
+  /* móvil en vertical (p. ej. iPhone): cabecera compacta y portada que se desplaza, con el crédito al final en lugar de tapar el botón */
+  @media (max-width:700px){
+    header{flex-wrap:wrap;gap:6px 8px;padding:6px 10px}
+    header h1{flex:1 1 100%;font-size:15px;line-height:1.2}
+    .dots{gap:5px;flex:1 1 auto;min-width:0}
+    .dot{width:20px;height:20px;border-width:2px;font-size:11px}
+    .iconbtn{padding:4px 10px;font-size:14px;border-radius:10px}
+  }
+  @media (max-width:700px),(max-height:640px){
+    #startScreen{justify-content:flex-start;overflow-y:auto;-webkit-overflow-scrolling:touch;padding:14px 14px 0;gap:10px}
+    #startScreen>*{flex:0 0 auto}
+    #startScreen svg{width:clamp(90px,26vw,150px)}
+    #startScreen h2{font-size:clamp(24px,7.4vw,42px);text-shadow:0 3px 0 rgba(0,0,0,.3)}
+    #startScreen p{font-size:clamp(16px,4.4vw,24px)}
+    #startScreen .startLegal{position:static;margin-top:auto;width:calc(100% + 28px);margin-left:-14px;margin-right:-14px}
+    #startScreen .btn.go{padding:8px 24px}
+  }
+  @media (max-height:480px){
+    #startScreen{gap:6px;padding-top:8px}
+    #startScreen svg{width:64px}
+    #startScreen h2{font-size:22px}
+    #startScreen p{font-size:14px;line-height:1.2}
+    #startScreen .startLegal{font-size:11px;padding:4px 10px}
+    #startScreen .startCredit{font-size:13px;padding:2px 10px}
+  }
   .screen{position:absolute;inset:0;z-index:5;display:flex;flex-direction:column;align-items:center;justify-content:center;
           gap:14px;text-align:center;padding:24px;background:radial-gradient(circle at 50% 30%,#2a8fbd,#10324a)}
   .screen h2{color:#fff;font-size:clamp(28px,5.4vw,76px);margin:0;text-shadow:0 5px 0 rgba(0,0,0,.35)}
